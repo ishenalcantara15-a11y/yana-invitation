@@ -11,20 +11,36 @@ document.addEventListener("DOMContentLoaded", function () {
     const RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbwkSxbXNJEwkM5FOSQl-rlesuG_K9UpifeKPCMg9mx7Bc9sC5o6IXHJLbdB-7WAAgMknA/exec";
 
 
-    // ==========================================
-    // OPEN INVITATION
-    // ==========================================
+// ==========================================
+// OPEN INVITATION
+// ==========================================
 
-    const intro = document.getElementById("intro");
-    const openInvite = document.getElementById("openInvite");
+const intro = document.getElementById("intro");
+const openInvite = document.getElementById("openInvite");
 
-    if (intro && openInvite) {
-        openInvite.addEventListener("click", function () {
-            intro.classList.add("hide");
-            document.body.classList.remove("intro-open");
-        });
-    }
+if (intro && openInvite) {
+    openInvite.addEventListener("click", function () {
 
+        // Automatically play background music
+        if (backgroundMusic) {
+            backgroundMusic.play()
+                .then(function () {
+                    if (musicToggle) {
+                        musicToggle.textContent = "🎵 Pause Music";
+                        musicToggle.classList.add("playing");
+                    }
+                })
+                .catch(function (error) {
+                    console.log("Music playback was blocked:", error);
+                });
+        }
+
+        // Hide the intro screen
+        intro.classList.add("hide");
+        document.body.classList.remove("intro-open");
+
+    });
+}
 
     // ==========================================
     // MOBILE NAVIGATION
@@ -302,39 +318,41 @@ const godparentsList = [
     // ==========================================
 
     const backgroundMusic = document.getElementById("backgroundMusic");
-    const musicToggle = document.getElementById("musicToggle");
+const musicToggle = document.getElementById("musicToggle");
 
-    if (backgroundMusic && musicToggle) {
+if (backgroundMusic && musicToggle) {
 
-        musicToggle.addEventListener("click", function () {
+    // Play or pause music using the button
+    musicToggle.addEventListener("click", function () {
 
-            if (backgroundMusic.paused) {
+        if (backgroundMusic.paused) {
 
-                backgroundMusic.play()
-                    .then(function () {
-                        musicToggle.textContent = "🎵 Pause Music";
-                        musicToggle.classList.add("playing");
-                    })
-                    .catch(function () {
-                        musicToggle.textContent = "🎵 Play Music";
-                    });
+            backgroundMusic.play()
+                .then(function () {
+                    musicToggle.textContent = "🎵 Pause Music";
+                    musicToggle.classList.add("playing");
+                })
+                .catch(function () {
+                    musicToggle.textContent = "🎵 Play Music";
+                });
 
-            } else {
+        } else {
 
-                backgroundMusic.pause();
-                musicToggle.textContent = "🎵 Play Music";
-                musicToggle.classList.remove("playing");
-
-            }
-
-        });
-
-        backgroundMusic.addEventListener("ended", function () {
+            backgroundMusic.pause();
             musicToggle.textContent = "🎵 Play Music";
             musicToggle.classList.remove("playing");
-        });
 
-    }
+        }
+
+    });
+
+    // Update button when music ends
+    backgroundMusic.addEventListener("ended", function () {
+        musicToggle.textContent = "🎵 Play Music";
+        musicToggle.classList.remove("playing");
+    });
+
+}
 
     // ==========================================
     // WEBSITE LOADED
