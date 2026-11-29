@@ -672,7 +672,7 @@ document.addEventListener("keydown", event => {
 });
 
 // ==========================================
-// 30 CANDLES FOR YANA
+// 34 CANDLES FOR YANA
 // ==========================================
 
 const CANDLE_API_URL = RSVP_ENDPOINT;
@@ -785,7 +785,7 @@ function loadClaimedCandles() {
 
 
 // ==========================================
-// GENERATE 30 CANDLES
+// GENERATE 34 CANDLES
 // ==========================================
 
 async function generateCandles() {
@@ -800,7 +800,7 @@ async function generateCandles() {
 
         candleGrid.innerHTML = "";
 
-        for (let i = 1; i <= 30; i++) {
+        for (let i = 1; i <= 34; i++) {
 
             const candle = document.createElement("button");
 
