@@ -2042,3 +2042,100 @@ footer {
     background: var(--pink);
     transform: translateY(-3px);
 }
+
+.church-card a.map-button {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 10 !important;
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 12px 22px;
+    background: var(--purple);
+    color: #765b91 !important;
+    text-decoration: none !important;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   CHURCH GOOGLE MAPS DESIGN
+========================================== */
+
+.church-map-container {
+    width: 100%;
+    height: 528px;
+    margin-top: 25px;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #e6d9ff;
+}
+
+.church-map-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
+
+/* Church Google Maps Button */
+.church-card .map-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 25px 40px;
+    border-radius: 50px;
+    background: var(--purple);
+    color: #765b91 !important;
+    text-decoration: none !important;
+    font-size: 18px;
+    font-weight: 800;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.church-card .map-button:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
+
+/* Church Map Reminder */
+.church-card .map-note {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #9886a5;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .church-map-container {
+        height: 350px;
+        border-radius: 20px;
+    }
+
+    .church-card .map-button {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 17px 25px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+}
+
+.church-map-container {
+    width: 100%;
+    height: 528px;
+    margin-top: 25px;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #e6d9ff;
+}
+
+.church-map-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
