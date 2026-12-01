@@ -2065,11 +2065,11 @@ footer {
 
 .church-map-container {
     width: 100%;
-    height: 528px;
+    height: 320px;
     margin-top: 25px;
-    border-radius: 28px;
+    border-radius: 18px;
     overflow: hidden;
-    background: #e6d9ff;
+    background: var(--blue);
 }
 
 .church-map-container iframe {
@@ -2077,6 +2077,12 @@ footer {
     height: 100%;
     display: block;
     border: 0;
+}
+
+@media (max-width: 600px) {
+    .church-map-container {
+        height: 320px;
+    }
 }
 
 /* Church Google Maps Button */
@@ -2122,20 +2128,4 @@ footer {
         font-size: 15px;
         box-sizing: border-box;
     }
-}
-
-.church-map-container {
-    width: 100%;
-    height: 528px;
-    margin-top: 25px;
-    border-radius: 28px;
-    overflow: hidden;
-    background: #e6d9ff;
-}
-
-.church-map-container iframe {
-    width: 100%;
-    height: 100%;
-    display: block;
-    border: 0;
 }
