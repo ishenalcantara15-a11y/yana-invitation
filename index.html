@@ -220,6 +220,7 @@
 <span>♡ View Memories</span>
 </section>
 
+```html
 <!-- LOCATION -->
 <section class="section map-section" id="location">
 
@@ -227,6 +228,7 @@
 
     <h2 class="script section-title">Find Your Way</h2>
 
+    <!-- RECEPTION VENUE CARD -->
     <div class="map-card">
 
         <div class="map-heading">
@@ -247,8 +249,8 @@
         </div>
 
         <a class="button button-secondary"
-            href="https://www.google.com/maps/search/?api=1&query=119%20Santa%20Lucia%20Road%2C%20San%20Miguel%2C%20Bulacan%2C%20Philippines"
-            target="_blank" rel="noopener">
+           href="https://www.google.com/maps/search/?api=1&query=119%20Santa%20Lucia%20Road%2C%20San%20Miguel%2C%20Bulacan%2C%20Philippines"
+           target="_blank" rel="noopener">
             Open in Google Maps ↗
         </a>
 
@@ -257,47 +259,51 @@
             the exact property, ask the host for a precise pin.
         </p>
 
+    </div><!-- END RECEPTION CARD -->
+
+
+    <!-- BAPTISM CHURCH CARD -->
     <div class="map-card church-card">
 
-    <!-- CHURCH HEADING -->
-    <div class="map-heading">
-        <span>⛪</span>
-        <div>
-            <h3>Baptism Church</h3>
-            <p>Sacred Heart of Jesus Parish Church</p>
-            <p>5XM6+C75, 1, San Miguel, Bulacan</p>
+        <div class="map-heading">
+            <span>⛪</span>
+            <div>
+                <h3>Baptism Church</h3>
+                <p>Sacred Heart of Jesus Parish Church</p>
+                <p>5XM6+C75, 1, San Miguel, Bulacan</p>
+            </div>
         </div>
-    </div>
 
-    <!-- GOOGLE MAPS PREVIEW -->
-    <div class="church-map-container" style="height:220px !important; max-height:220px; overflow:hidden;"></div>
-        <iframe
-            src="https://maps.google.com/maps?q=5XM6%2BC75%2C%20San%20Miguel%2C%20Bulacan&z=17&output=embed"
-            width="100%"
-            height="220"
-            style="border:0;"
-            allowfullscreen
-            loading="lazy">
-        </iframe>
-    </div>
+<!-- GOOGLE MAPS PREVIEW -->
+<div class="church-map-container"
+     style="height:220px !important; max-height:220px; overflow:hidden;">
 
-    <!-- GOOGLE MAPS BUTTON -->
-    <a class="button button-secondary"
-       href="https://maps.app.goo.gl/itcEidsM8L2TkLJy5"
-       target="_blank"
-       rel="noopener noreferrer">
-        Open in Google Maps ↗
-    </a>
-
-    <!-- TRAVEL REMINDER -->
-    <p class="map-note">
-        Please check the church location before travelling.
-        We look forward to celebrating Yana's special day with you! ♡
-    </p>
+    <iframe
+        src="https://maps.google.com/maps?q=5XM6%2BC75%2C%20San%20Miguel%2C%20Bulacan&z=17&output=embed"
+        width="100%"
+        height="220"
+        style="border:0; width:100%; height:220px;"
+        allowfullscreen
+        loading="lazy">
+    </iframe>
 
 </div>
+        <a class="button button-secondary"
+           href="https://maps.app.goo.gl/itcEidsM8L2TkLJy5"
+           target="_blank"
+           rel="noopener noreferrer">
+            Open in Google Maps ↗
+        </a>
+
+        <p class="map-note">
+            Please check the church location before travelling.
+            We look forward to celebrating Yana's special day! ♡
+        </p>
+
+    </div>
 
 </section>
+
 
 <!-- ATTIRE -->
 <section class="section attire-section">
@@ -615,7 +621,7 @@
 
 </div>
 
-<script src="script.js?v=13"></script>
+<script src="script.js?v=14"></script>
 
 </body>
 </html>
