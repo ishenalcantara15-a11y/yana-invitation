@@ -636,13 +636,17 @@ nav a:hover {
 }
 
 .church-placeholder {
-  height: 140px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, var(--purple), var(--pink), var(--yellow));
-  display: grid;
-  place-items: center;
-  text-align: center;
-  font-weight: 800;
+    min-height: 100px;
+    padding: 20px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--purple), var(--pink), var(--yellow));
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-weight: 800;
+    line-height: 1.6;
+    color: #765b91;
+    box-sizing: border-box;
 }
 
 /* ATTIRE */
@@ -2020,3 +2024,21 @@ footer {
         padding: 30px 20px;
     }
   }
+
+  .church-card .map-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 25px;
+    background: var(--purple);
+    color: #765b91;
+    text-decoration: none;
+    font-weight: 800;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.church-card .map-button:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
