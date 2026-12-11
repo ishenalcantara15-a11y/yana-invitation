@@ -215,8 +215,8 @@ if (intro && openInvite) {
     // GODPARENTS LIST
     // ==========================================
 
-const godparentsList = [
 
+const godparentsList = [
     { name: "Ailene D. Ligon", role: "Ninang" },
     { name: "Aldrin S. Feliciano", role: "Ninong" },
     { name: "Amalia E. Velayo", role: "Ninang" },
@@ -233,25 +233,31 @@ const godparentsList = [
     { name: "Ishen Alcantara", role: "Ninang" },
     { name: "Janet G. Tizuela", role: "Ninang" },
     { name: "Jaylyn L. Carpio", role: "Ninang" },
+    { name: "Jeosh Domingo", role: "Ninong" },
     { name: "Jocelyn S. Yulay", role: "Ninang" },
     { name: "John Cris Cabrera", role: "Ninong" },
+    { name: "Jonathaniel Y. Parulan", role: "Ninong" },
+    { name: "Kharmina M. Yamat", role: "Ninang" },
     { name: "Kristelle SM. Marzan", role: "Ninang" },
     { name: "Krychel Ira DC. Alcantara", role: "Ninang" },
     { name: "Lanie T. Dantis", role: "Ninang" },
+    { name: "Leicka Mharie M. Dela Cruz", role: "Ninang" },
     { name: "Lucky D. Lomotos", role: "Ninang" },
+    { name: "Ma. Teresa G. Sta. Maria", role: "Ninang" },
+    { name: "Mae Bern Manahan", role: "Ninang" },
     { name: "Margie C. Del Rosario", role: "Ninang" },
     { name: "Marjorie DC. Culala", role: "Ninang" },
     { name: "Marjorie I. Villacete", role: "Ninang" },
-    { name: "Marvic P. Delos Reyes", role: "Ninong" },
     { name: "Mary Grace T. San Pedro", role: "Ninang" },
+    { name: "Marvic P. Delos Reyes", role: "Ninong" },
     { name: "Melvin Mascariola", role: "Ninong" },
     { name: "Mike Joseph R. Quizon", role: "Ninong" },
     { name: "Ric Mark SM. Duquilar", role: "Ninong" },
+    { name: "Rhoemi C. Bundoc", role: "Ninong" },
     { name: "Romel Pineda", role: "Ninong" },
     { name: "Sabriel Nicole K. Lomoljo", role: "Ninang" },
     { name: "Samantha Rei K. Lomoljo", role: "Ninang" },
     { name: "Shikaina M. Lazaro", role: "Ninang" }
-
 ];
 
     // ==========================================
